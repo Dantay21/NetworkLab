@@ -18,7 +18,7 @@ Initially planned to have a dedicated server for dhcp however opted to use the 	
 
 vlan 10 sales - ip address 192.168.10.0/27 default gateway 192.168.10.1/27
 vlan 20 IT - ip address 192.168.20.0/28 default gateway 192.168.20.1/28
-vlan 30 sales - ip address 192.168.30.0/28 default gateway 192.168.10.1/28
+vlan 30 sales - ip address 192.168.30.0/28 default gateway 192.168.30.1/28
 vlan 99 management - ip address 192.168.99.0/24 default gateway 192.168.99.1/24
 
 Customer edge lan facing int ip address 10.0.12.0/30 10.0.12.2. ISP facing int ip 203.0.113.0/30 203.0.113.1
